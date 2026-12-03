@@ -2,6 +2,10 @@
 
 # Laravel Rust npm Readme
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-npm-readme/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-npm-readme/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-npm-readme/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square)](LICENSE.md)
+
 Fetch an npm package's README from the registry and render it to HTML in [Laravel for Rust](https://laravel.com/rust). Results are cached per package, including packages without a README; a registry outage isn't cached. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-npm-readme](https://github.com/jeffersongoncalves/laravel-npm-readme). The cache lives in process memory.

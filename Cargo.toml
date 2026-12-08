@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-npm-readme"
+name = "jeffersongoncalves-laravel-rust-npm-readme"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Render npm package READMEs to HTML in Laravel for Rust: registry 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-npm-readme"
 keywords = ["laravel", "npm", "readme", "markdown"]
+
+[lib]
+name = "laravel_rust_npm_readme"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

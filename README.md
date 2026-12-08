@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-npm-readme](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-npm-readme = "0.2"
+jeffersongoncalves-laravel-rust-npm-readme = "0.2"
 ```
 
 ```rust

@@ -12,7 +12,7 @@ keywords = ["laravel", "npm", "readme", "markdown"]
 name = "laravel_rust_npm_readme"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
 regex = "1.13.2"
 serde_json = "1.0.154"
